@@ -1,0 +1,14 @@
+rustc 1.101.0-nightly (f9ceb4a4d 2026-10-31)
+cargo build --locked -Z build-std=core --target aarch64-unknown-qnx --release
+target_arch="aarch64"
+target_os="qnx"
+target/aarch64-unknown-qnx/release/libchaoslab.a
+chaoslab-006cf63f934d3eb7.chaoslab.6a3d2b7686501374-cgu.0.rcgu.o
+Class:                             ELF64
+Type:                              REL (Relocatable file)
+Machine:                           AArch64
+U MsgSendPulse
+0000000000000000 T chaos_emit
+0000000000000000 T chaos_step
+Object SHA256 064d8e9665da67b1ade1d56647ee22f18b3f0c1b3fa1960035ecb02d7b63be6f
+Object verified. Final SDK link and guest execution are separate steps.

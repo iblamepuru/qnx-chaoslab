@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="ChaosLab" tests="31" failures="0" skipped="4" errors="0">
+  <testcase classname="baseline" name="SR-01 Stop latency">
+    <skipped message="No stop event" />
+    <system-out>None ms (limit 100 ms)</system-out>
+  </testcase>
+  <testcase classname="baseline" name="SR-02 Recovery time">
+    <skipped message="No stop event" />
+    <system-out>None ms (limit 130 ms)</system-out>
+  </testcase>
+  <testcase classname="baseline" name="SR-03 Unsafe motion">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="baseline" name="SR-04 Unexpected faults">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="baseline" name="SR-05 State errors">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="baseline" name="SR-06 Stimulus errors">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="delay" name="SR-01 Stop latency">
+    <system-out>35.215 ms (limit 100 ms)</system-out>
+  </testcase>
+  <testcase classname="delay" name="SR-02 Recovery time">
+    <system-out>105.197 ms (limit 130 ms)</system-out>
+  </testcase>
+  <testcase classname="delay" name="SR-03 Unsafe motion">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="delay" name="SR-04 Unexpected faults">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="delay" name="SR-05 State errors">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="delay" name="SR-06 Stimulus errors">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="drop" name="SR-01 Stop latency">
+    <system-out>6.175 ms (limit 100 ms)</system-out>
+  </testcase>
+  <testcase classname="drop" name="SR-02 Recovery time">
+    <system-out>105.135 ms (limit 130 ms)</system-out>
+  </testcase>
+  <testcase classname="drop" name="SR-03 Unsafe motion">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="drop" name="SR-04 Unexpected faults">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="drop" name="SR-05 State errors">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="drop" name="SR-06 Stimulus errors">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="load" name="SR-01 Stop latency">
+    <skipped message="No stop event" />
+    <system-out>None ms (limit 100 ms)</system-out>
+  </testcase>
+  <testcase classname="load" name="SR-02 Recovery time">
+    <skipped message="No stop event" />
+    <system-out>None ms (limit 130 ms)</system-out>
+  </testcase>
+  <testcase classname="load" name="SR-03 Unsafe motion">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="load" name="SR-04 Unexpected faults">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="load" name="SR-05 State errors">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="load" name="SR-06 Stimulus errors">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="load" name="SR-07 Load misses">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="stale" name="SR-01 Stop latency">
+    <system-out>7.319 ms (limit 100 ms)</system-out>
+  </testcase>
+  <testcase classname="stale" name="SR-02 Recovery time">
+    <system-out>105.196 ms (limit 130 ms)</system-out>
+  </testcase>
+  <testcase classname="stale" name="SR-03 Unsafe motion">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="stale" name="SR-04 Unexpected faults">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="stale" name="SR-05 State errors">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="stale" name="SR-06 Stimulus errors">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+</testsuite>

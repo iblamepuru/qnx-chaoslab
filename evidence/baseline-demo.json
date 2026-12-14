@@ -1,0 +1,1464 @@
+{
+  "rows": [
+    {
+      "i": 0,
+      "rx": 0,
+      "us": 2514,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 1,
+      "rx": 1,
+      "us": 6218,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 2,
+      "rx": 2,
+      "us": 6371,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 3,
+      "rx": 3,
+      "us": 5996,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 4,
+      "rx": 4,
+      "us": 5923,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 5,
+      "rx": 5,
+      "us": 5804,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 6,
+      "rx": 6,
+      "us": 5715,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 7,
+      "rx": 7,
+      "us": 5654,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 8,
+      "rx": 8,
+      "us": 5590,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 9,
+      "rx": 9,
+      "us": 5537,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 10,
+      "rx": 10,
+      "us": 5408,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 11,
+      "rx": 11,
+      "us": 5650,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 12,
+      "rx": 12,
+      "us": 6518,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 13,
+      "rx": 13,
+      "us": 5193,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 14,
+      "rx": 14,
+      "us": 5642,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 15,
+      "rx": 15,
+      "us": 4999,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 16,
+      "rx": 16,
+      "us": 6015,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 17,
+      "rx": 17,
+      "us": 4861,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 18,
+      "rx": 18,
+      "us": 4825,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 19,
+      "rx": 19,
+      "us": 4658,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 20,
+      "rx": 20,
+      "us": 4643,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 21,
+      "rx": 21,
+      "us": 4543,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 22,
+      "rx": 22,
+      "us": 4597,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 23,
+      "rx": 23,
+      "us": 4357,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 24,
+      "rx": 24,
+      "us": 4259,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 25,
+      "rx": 25,
+      "us": 4183,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 26,
+      "rx": 26,
+      "us": 4274,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 27,
+      "rx": 27,
+      "us": 4063,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 28,
+      "rx": 28,
+      "us": 3957,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 29,
+      "rx": 29,
+      "us": 3866,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 30,
+      "rx": 30,
+      "us": 3766,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 31,
+      "rx": 31,
+      "us": 4064,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 32,
+      "rx": 32,
+      "us": 3625,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 33,
+      "rx": 33,
+      "us": 3561,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 34,
+      "rx": 34,
+      "us": 3445,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 35,
+      "rx": 35,
+      "us": 3434,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 36,
+      "rx": 36,
+      "us": 3272,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 37,
+      "rx": 37,
+      "us": 3278,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 38,
+      "rx": 38,
+      "us": 3139,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 39,
+      "rx": 39,
+      "us": 3020,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 40,
+      "rx": 40,
+      "us": 2964,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 41,
+      "rx": 41,
+      "us": 2851,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 42,
+      "rx": 42,
+      "us": 2816,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 43,
+      "rx": 43,
+      "us": 8196,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 44,
+      "rx": 44,
+      "us": 2646,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 45,
+      "rx": 45,
+      "us": 2596,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 46,
+      "rx": 46,
+      "us": 2564,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 47,
+      "rx": 47,
+      "us": 2364,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 48,
+      "rx": 48,
+      "us": 2315,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 49,
+      "rx": 49,
+      "us": 2206,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 50,
+      "rx": 50,
+      "us": 6700,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 51,
+      "rx": 51,
+      "us": 6074,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 52,
+      "rx": 52,
+      "us": 6183,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 53,
+      "rx": 53,
+      "us": 5881,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 54,
+      "rx": 54,
+      "us": 5856,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 55,
+      "rx": 55,
+      "us": 5843,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 56,
+      "rx": 56,
+      "us": 7061,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 57,
+      "rx": 57,
+      "us": 5996,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 58,
+      "rx": 58,
+      "us": 6154,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 59,
+      "rx": 59,
+      "us": 6012,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 60,
+      "rx": 60,
+      "us": 5369,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 61,
+      "rx": 61,
+      "us": 7510,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 62,
+      "rx": 62,
+      "us": 5193,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 63,
+      "rx": 63,
+      "us": 5180,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 64,
+      "rx": 64,
+      "us": 5052,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 65,
+      "rx": 65,
+      "us": 4905,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 66,
+      "rx": 66,
+      "us": 5052,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 67,
+      "rx": 67,
+      "us": 4834,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 68,
+      "rx": 68,
+      "us": 4849,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 69,
+      "rx": 69,
+      "us": 4623,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 70,
+      "rx": 70,
+      "us": 4556,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 71,
+      "rx": 71,
+      "us": 4443,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 72,
+      "rx": 72,
+      "us": 4393,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 73,
+      "rx": 73,
+      "us": 4250,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 74,
+      "rx": 74,
+      "us": 4199,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 75,
+      "rx": 75,
+      "us": 4066,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 76,
+      "rx": 76,
+      "us": 4071,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 77,
+      "rx": 77,
+      "us": 3987,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 78,
+      "rx": 78,
+      "us": 3875,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 79,
+      "rx": 79,
+      "us": 3888,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 80,
+      "rx": 80,
+      "us": 3869,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 81,
+      "rx": 81,
+      "us": 3621,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 82,
+      "rx": 82,
+      "us": 3554,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 83,
+      "rx": 83,
+      "us": 3502,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 84,
+      "rx": 84,
+      "us": 3498,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 85,
+      "rx": 85,
+      "us": 3272,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 86,
+      "rx": 86,
+      "us": 3237,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 87,
+      "rx": 87,
+      "us": 3140,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 88,
+      "rx": 88,
+      "us": 3064,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 89,
+      "rx": 89,
+      "us": 2958,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 90,
+      "rx": 90,
+      "us": 2916,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 91,
+      "rx": 91,
+      "us": 2813,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 92,
+      "rx": 92,
+      "us": 2765,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 93,
+      "rx": 93,
+      "us": 3034,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 94,
+      "rx": 94,
+      "us": 2643,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 95,
+      "rx": 95,
+      "us": 2519,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 96,
+      "rx": 96,
+      "us": 2525,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 97,
+      "rx": 97,
+      "us": 2398,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 98,
+      "rx": 98,
+      "us": 2266,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 99,
+      "rx": 99,
+      "us": 6153,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 100,
+      "rx": 100,
+      "us": 6280,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 101,
+      "rx": 101,
+      "us": 7105,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 102,
+      "rx": 102,
+      "us": 7894,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 103,
+      "rx": 103,
+      "us": 5923,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 104,
+      "rx": 104,
+      "us": 6086,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 105,
+      "rx": 105,
+      "us": 5923,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 106,
+      "rx": 106,
+      "us": 5643,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 107,
+      "rx": 107,
+      "us": 5523,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 108,
+      "rx": 108,
+      "us": 5497,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 109,
+      "rx": 109,
+      "us": 5460,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 110,
+      "rx": 110,
+      "us": 5309,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 111,
+      "rx": 111,
+      "us": 5281,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 112,
+      "rx": 112,
+      "us": 5271,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 113,
+      "rx": 113,
+      "us": 5123,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 114,
+      "rx": 114,
+      "us": 6783,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 115,
+      "rx": 115,
+      "us": 4883,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 116,
+      "rx": 116,
+      "us": 4830,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 117,
+      "rx": 117,
+      "us": 4701,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 118,
+      "rx": 118,
+      "us": 4670,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 119,
+      "rx": 119,
+      "us": 4695,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 120,
+      "rx": 120,
+      "us": 6248,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 121,
+      "rx": 121,
+      "us": 4384,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 122,
+      "rx": 122,
+      "us": 4324,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 123,
+      "rx": 123,
+      "us": 5636,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 124,
+      "rx": 124,
+      "us": 4204,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 125,
+      "rx": 125,
+      "us": 4050,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 126,
+      "rx": 126,
+      "us": 4103,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 127,
+      "rx": 127,
+      "us": 4017,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 128,
+      "rx": 128,
+      "us": 4013,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 129,
+      "rx": 129,
+      "us": 4308,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 130,
+      "rx": 130,
+      "us": 3707,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 131,
+      "rx": 131,
+      "us": 4670,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 132,
+      "rx": 132,
+      "us": 3548,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 133,
+      "rx": 133,
+      "us": 3541,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 134,
+      "rx": 134,
+      "us": 3575,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 135,
+      "rx": 135,
+      "us": 3290,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 136,
+      "rx": 136,
+      "us": 3400,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 137,
+      "rx": 137,
+      "us": 3180,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 138,
+      "rx": 138,
+      "us": 3008,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 139,
+      "rx": 139,
+      "us": 2938,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 140,
+      "rx": 140,
+      "us": 2890,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 141,
+      "rx": 141,
+      "us": 2762,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 142,
+      "rx": 142,
+      "us": 2723,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 143,
+      "rx": 143,
+      "us": 2613,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 144,
+      "rx": 144,
+      "us": 2526,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 145,
+      "rx": 145,
+      "us": 2569,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 146,
+      "rx": 146,
+      "us": 3603,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 147,
+      "rx": 147,
+      "us": 3826,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 148,
+      "rx": 148,
+      "us": 2962,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 149,
+      "rx": 149,
+      "us": 6650,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 150,
+      "rx": 150,
+      "us": 6068,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 151,
+      "rx": 151,
+      "us": 5954,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 152,
+      "rx": 152,
+      "us": 5906,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 153,
+      "rx": 153,
+      "us": 5920,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 154,
+      "rx": 154,
+      "us": 6079,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 155,
+      "rx": 155,
+      "us": 5645,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 156,
+      "rx": 156,
+      "us": 5676,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 157,
+      "rx": 157,
+      "us": 5488,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 158,
+      "rx": 158,
+      "us": 6203,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 159,
+      "rx": 159,
+      "us": 5612,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 160,
+      "rx": 160,
+      "us": 5403,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 161,
+      "rx": 161,
+      "us": 5186,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 162,
+      "rx": 162,
+      "us": 5193,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 163,
+      "rx": 163,
+      "us": 4964,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 164,
+      "rx": 164,
+      "us": 4950,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 165,
+      "rx": 165,
+      "us": 4817,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 166,
+      "rx": 166,
+      "us": 4977,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 167,
+      "rx": 167,
+      "us": 5610,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 168,
+      "rx": 168,
+      "us": 4650,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 169,
+      "rx": 169,
+      "us": 4630,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 170,
+      "rx": 170,
+      "us": 4459,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 171,
+      "rx": 171,
+      "us": 4346,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 172,
+      "rx": 172,
+      "us": 4267,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 173,
+      "rx": 173,
+      "us": 4544,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 174,
+      "rx": 174,
+      "us": 4113,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 175,
+      "rx": 175,
+      "us": 4079,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 176,
+      "rx": 176,
+      "us": 3959,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 177,
+      "rx": 177,
+      "us": 3839,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 178,
+      "rx": 178,
+      "us": 3803,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    },
+    {
+      "i": 179,
+      "rx": 179,
+      "us": 3700,
+      "state": 3,
+      "late": false,
+      "unsafe": false
+    }
+  ],
+  "plan": {
+    "scenario": "baseline",
+    "seconds": 3,
+    "budget": 20
+  },
+  "started": "2026-12-14T14:55:22.657Z",
+  "source": "Linux,host,pipe",
+  "summary": {
+    "passed": true,
+    "misses": 0,
+    "invalid": 0,
+    "p99_us": 7894,
+    "peak_us": 8196,
+    "recovery_us": null,
+    "holds": 0,
+    "unsafe_motion": 0,
+    "unexpected_faults": 0,
+    "controller_errors": 0,
+    "stimulus_errors": 0
+  }
+}

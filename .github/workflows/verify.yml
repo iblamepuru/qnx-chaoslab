@@ -1,0 +1,36 @@
+name: QNX controller and Linux harness
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned compiler and core sources
+        run: rustup toolchain install nightly-2026-11-01 --profile minimal --component rust-src
+      - name: Verify QNX 8.0 object and linked Linux instructions
+        run: make proof
+      - name: Package offline Raspberry Pi walkthrough
+        run: python3 tools/pi_offline.py
+      - name: Test controller and run live host integration
+        run: |
+          make test
+          node tests/models.mjs
+      - name: Run resilience suite
+        run: python3 chaoslab run test-scenarios/ --junit build/results.xml --out build/results.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: qnx-controller
+          path: |
+            build/ChaosLab-Raspberry-Pi.html
+            build/proof.txt
+            build/arm.txt
+            build/slow.txt
+            build/*.qnx.o
+            build/results.xml
+            build/results.json
+            target/aarch64-unknown-qnx/release/libchaoslab.a
+            target/x86_64-pc-qnx/release/libchaoslab.a

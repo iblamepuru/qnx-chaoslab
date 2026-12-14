@@ -1,0 +1,91 @@
+1
+00:00:00,500 --> 00:00:05,434
+A warehouse robot loses its sensor. How quickly does it stop, and how do you prove it?
+
+2
+00:00:05,984 --> 00:00:14,146
+ChaosLab runs controller code built for QNX 8.0, inside a Linux test bench. This warehouse and the drive are simulated.
+
+3
+00:00:14,696 --> 00:00:22,196
+Let's start a live run. Every fifty milliseconds, a real controller decision moves this robot, or holds it still.
+
+4
+00:00:22,746 --> 00:00:28,412
+I'll disconnect the virtual sensor. Watch the scan disappear, and follow the fault through the signal path.
+
+5
+00:00:28,962 --> 00:00:34,767
+Once the signal returns, the drive waits for three consecutive valid samples before moving again.
+
+6
+00:00:35,317 --> 00:00:42,434
+The test reports stop and recovery times separately. We can rewind straight to the fault and inspect the exact cycle.
+
+7
+00:00:42,984 --> 00:00:48,998
+Now for a harder case. What if every message arrives on time, but the sensor keeps repeating old data?
+
+8
+00:00:49,548 --> 00:00:54,830
+The sensor repeats the same sequence number. The controller rejects it, even below the deadline.
+
+9
+00:00:55,380 --> 00:01:02,787
+The chart separates timing from freshness. Each test also checks for unsafe motion, unexpected faults, and state errors.
+
+10
+00:01:03,337 --> 00:01:10,257
+We can edit the limits to match a requirement. In this example, the drive must recover within a hundred and thirty milliseconds.
+
+11
+00:01:10,807 --> 00:01:17,401
+Here are two recorded builds with the same three second signal loss. Build B waits one extra cycle before restarting.
+
+12
+00:01:17,951 --> 00:01:24,592
+That one change pushes recovery from a hundred and five milliseconds to a hundred and fifty five. The new build fails.
+
+13
+00:01:25,142 --> 00:01:33,188
+These are the actual command line results. Each requirement becomes a JUnit test case. A regression returns a failing exit code.
+
+14
+00:01:33,738 --> 00:01:41,284
+The scheduling lab is a separate model. Watch how priority inheritance lets a blocked high priority task meet its deadline.
+
+15
+00:01:42,100 --> 00:01:46,883
+How would this work on a Raspberry Pi? Open the three-dimensional hardware walkthrough.
+
+16
+00:01:47,433 --> 00:01:53,029
+The ultrasonic sensor feeds the controller. The green light means the motor driver is enabled.
+
+17
+00:01:53,579 --> 00:01:59,442
+Disconnect the sensor. The controller sees a missing sample, switches the light to red, and stops the motor.
+
+18
+00:01:59,992 --> 00:02:05,577
+Reconnect it. We've slowed down the three fresh readings so you can see why motion resumes.
+
+19
+00:02:06,127 --> 00:02:12,895
+Now let's run the controller live on Linux. The electronics are virtual, and the decisions come from the compiled controller.
+
+20
+00:02:13,445 --> 00:02:19,633
+I'll unplug the sensor during the test. The red light comes on. When fresh data returns, the wheel spins again.
+
+21
+00:02:20,634 --> 00:02:29,098
+Finally, here are the cross compiled objects for both architectures. The Linux harness verifies that it runs the same controller bytes.
+
+22
+00:02:29,600 --> 00:02:39,800
+Evidence of QNX use: QNX-specific APIs, QNX 8.0 toolchains, verifiable build output, and a host tool for QNX 8.0 targets.
+
+23
+00:02:40,648 --> 00:02:48,543
+Native pulse testing needs a QNX target. You can reproduce the host experiments today with the included codelab.

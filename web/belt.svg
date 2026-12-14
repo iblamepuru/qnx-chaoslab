@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" role="img" aria-label="Parcel conveyor with sensor gate, motor and indicator lamp">
+<defs>
+ <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#65788d"/><stop offset=".12" stop-color="#46576d"/><stop offset="1" stop-color="#253146"/></linearGradient>
+ <linearGradient id="rubber" x2="0" y2="1"><stop stop-color="#212e41"/><stop offset="1" stop-color="#101927"/></linearGradient>
+ <linearGradient id="box" x2="0" y2="1"><stop stop-color="#ffbc71"/><stop offset="1" stop-color="#df8544"/></linearGradient>
+ <linearGradient id="scan" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".6"/><stop offset="1" stop-color="currentColor" stop-opacity=".08"/></linearGradient>
+ <pattern id="rollers" width="25" height="24" patternUnits="userSpaceOnUse" patternTransform="skewX(-47)"><rect width="23" height="24" fill="url(#metal)"/></pattern>
+ <pattern id="stripe" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="skewX(-28)"><rect width="7" height="14" fill="#fcaa50"/></pattern>
+ <clipPath id="line"><rect x="62" y="20" width="643" height="104"/></clipPath>
+ <g id="support"><path fill="#233044" d="M0 0h21v47H0z"/><path fill="#52667c" d="M0 0h6v47H0z"/><path fill="#101a2b" d="M21 0l9 -7v46l-9 8z"/><path fill="url(#metal)" d="M-7 47h34v6H-7z"/></g>
+ <g id="parcel">
+  <path fill="#050a13" opacity=".46" d="M0 0h71l23 -16H24z" transform="translate(0 4)"/>
+  <path fill="url(#box)" d="M0 0v-50h64V0z"/><path fill="#b76230" d="M64 0v-50l22-13v49z"/>
+  <path fill="#ffd298" d="M0 -50l22 -13h64L64 -50z"/>
+  <path fill="#ffe5bc" d="M26-50l22-13h11L37-50v15H26z"/>
+  <rect x="6" y="-21" width="25" height="15" rx="1" fill="#fff2d4"/>
+  <path stroke="#37281c" stroke-width="6" stroke-dasharray="1 1 2 1 1 2 3 1" d="M9-16h19"/>
+  <path stroke="#84502b" d="M9-10h11M48-7h11M50-10v-9l-2 3m2-3 2 3m4 6v-9l-2 3m2-3 2 3"/>
+ </g>
+ <g id="wheel"><circle r="12" fill="#0c1420" stroke="#7890a4"/><circle r="8" fill="url(#metal)"/><circle r="3" fill="#0d1624"/></g>
+</defs>
+<ellipse fill="#070d17" opacity=".64" cx="396" cy="194" rx="348" ry="11"/>
+<use href="#support" x="117" y="143"/><use href="#support" x="627" y="143"/>
+<use href="#support" x="373" y="143"/>
+<path d="M108 181h547" stroke="#26384a" stroke-width="5"/>
+<path d="M447 37h18v88h-18z" fill="url(#metal)"/>
+<path d="M71 127l30-25h622q25 2 20 25l-27 25z" fill="#172333" stroke="#6d8195"/>
+<path d="M70 126l30-24h621l-28 24z" fill="url(#rollers)"/>
+<rect x="56" y="122" width="667" height="36" rx="18" fill="url(#metal)" stroke="#8293a8"/>
+<rect x="60" y="126" width="659" height="28" rx="14" fill="url(#rubber)"/>
+<use href="#wheel" x="75" y="140"/><use href="#wheel" x="704" y="140"/>
+<path stroke="#47596d" stroke-width="10" stroke-dasharray="2 13" d="M97 140h590"/>
+<path stroke="#8a9bad" stroke-width="2" d="M112 159h547"/>
+<path stroke="url(#stripe)" stroke-width="7" d="M142 164h56m377 0h56"/>
+<g clip-path="url(#line)"><g id="cargo">
+ <use href="#parcel" x="-105" y="116"/><use href="#parcel" x="105" y="116"/>
+ <use href="#parcel" x="315" y="116"/><use href="#parcel" x="525" y="116"/><use href="#parcel" x="735" y="116"/>
+</g></g>
+<path fill="url(#scan)" d="M395 57h47l18 64h-84z"/>
+<path stroke="currentColor" stroke-width="2" d="M376 120h84"/>
+<path fill="url(#metal)" stroke="#7389a2" d="M365 31h103v27H365z"/>
+<path fill="#98aabe" d="M365 31l14-9h103l-14 9z"/><path fill="#243248" d="M468 31l14-9v25l-14 11z"/>
+<path fill="#142032" stroke="#667b94" d="M372 36h88v16h-88z"/>
+<path stroke="currentColor" stroke-width="4" d="M391 44h48"/>
+<circle cx="380" cy="44" r="2" fill="#a1b5c3"/><circle cx="452" cy="44" r="2" fill="#a1b5c3"/>
+<g transform="translate(637 123)"><rect width="46" height="39" rx="5" fill="url(#metal)" stroke="#899cb2"/><circle cx="23" cy="19.5" r="15" fill="#101b29" stroke="#8393a4"/><path id="rotor" stroke="currentColor" stroke-width="4" d="M23 9v21M13 19h20"/></g>
+<path d="M187 45h-86m-6 0H82m111 0-6-4v8zM601 45h70m-76 0h-9m91 0-6-4v8z" stroke="#69849d" fill="none"/>
+<g font-family="monospace" font-size="11" fill="#a2b6ca" letter-spacing="1"><text x="487" y="32">SENSOR</text><text x="684" y="184">DRIVE</text></g>
+<path d="M660 163v17h17" stroke="#657991" fill="none"/>
+</svg>

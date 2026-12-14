@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="ChaosLab" tests="6" failures="1" skipped="0" errors="0">
+  <testcase classname="drop" name="SR-01 Stop latency">
+    <system-out>6.208 ms (limit 100 ms)</system-out>
+  </testcase>
+  <testcase classname="drop" name="SR-02 Recovery time">
+    <failure message="155.295 ms (limit 130 ms)" />
+    <system-out>155.295 ms (limit 130 ms)</system-out>
+  </testcase>
+  <testcase classname="drop" name="SR-03 Unsafe motion">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="drop" name="SR-04 Unexpected faults">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="drop" name="SR-05 State errors">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+  <testcase classname="drop" name="SR-06 Stimulus errors">
+    <system-out>0  (limit 0 )</system-out>
+  </testcase>
+</testsuite>

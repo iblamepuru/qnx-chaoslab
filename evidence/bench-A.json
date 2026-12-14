@@ -1,0 +1,1897 @@
+{
+  "plan": {
+    "scenario": "drop",
+    "seconds": 3,
+    "budget": 20,
+    "build": "A"
+  },
+  "source": "Linux,host,pipe",
+  "pid": 3588,
+  "required": 3,
+  "sha256": "2a2358b29000a7660b76992d9d2d813c30ec82b74a115f15e6ad4878998e6175",
+  "rows": [
+    {
+      "i": 0,
+      "rx": 0,
+      "us": 2241,
+      "decision_us": 2241,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 1,
+      "rx": 1,
+      "us": 6356,
+      "decision_us": 6356,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 2,
+      "rx": 2,
+      "us": 6254,
+      "decision_us": 6254,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 3,
+      "rx": 3,
+      "us": 6001,
+      "decision_us": 6001,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 4,
+      "rx": 4,
+      "us": 5892,
+      "decision_us": 5892,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 5,
+      "rx": 5,
+      "us": 6777,
+      "decision_us": 6777,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 6,
+      "rx": 6,
+      "us": 5852,
+      "decision_us": 5852,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 7,
+      "rx": 7,
+      "us": 5877,
+      "decision_us": 5877,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 8,
+      "rx": 8,
+      "us": 6333,
+      "decision_us": 6719,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 9,
+      "rx": 9,
+      "us": 5568,
+      "decision_us": 5568,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 10,
+      "rx": 10,
+      "us": 5480,
+      "decision_us": 5480,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 11,
+      "rx": 11,
+      "us": 5353,
+      "decision_us": 5353,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 12,
+      "rx": 12,
+      "us": 6756,
+      "decision_us": 6756,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 13,
+      "rx": 13,
+      "us": 5293,
+      "decision_us": 5293,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 14,
+      "rx": 14,
+      "us": 5212,
+      "decision_us": 5213,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 15,
+      "rx": 15,
+      "us": 5025,
+      "decision_us": 5025,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 16,
+      "rx": 16,
+      "us": 4914,
+      "decision_us": 4914,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 17,
+      "rx": 17,
+      "us": 4869,
+      "decision_us": 4869,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 18,
+      "rx": 18,
+      "us": 4777,
+      "decision_us": 4777,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 19,
+      "rx": 19,
+      "us": 4700,
+      "decision_us": 4700,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 20,
+      "rx": 20,
+      "us": 4607,
+      "decision_us": 4607,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 21,
+      "rx": 21,
+      "us": 4568,
+      "decision_us": 4569,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 22,
+      "rx": 22,
+      "us": 4479,
+      "decision_us": 4479,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 23,
+      "rx": 23,
+      "us": 4362,
+      "decision_us": 4362,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 24,
+      "rx": 24,
+      "us": 4289,
+      "decision_us": 4289,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 25,
+      "rx": 25,
+      "us": 4899,
+      "decision_us": 4899,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 26,
+      "rx": 26,
+      "us": 4229,
+      "decision_us": 4229,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 27,
+      "rx": 27,
+      "us": 4092,
+      "decision_us": 4092,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 28,
+      "rx": 28,
+      "us": 3946,
+      "decision_us": 3946,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 29,
+      "rx": 29,
+      "us": 3891,
+      "decision_us": 3891,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 30,
+      "rx": 30,
+      "us": 4275,
+      "decision_us": 4275,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 31,
+      "rx": 31,
+      "us": 3720,
+      "decision_us": 3720,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 32,
+      "rx": 32,
+      "us": 3734,
+      "decision_us": 3734,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 33,
+      "rx": 33,
+      "us": 3540,
+      "decision_us": 3540,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 34,
+      "rx": 34,
+      "us": 3575,
+      "decision_us": 3576,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 35,
+      "rx": 35,
+      "us": 3432,
+      "decision_us": 3432,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 36,
+      "rx": 36,
+      "us": 3360,
+      "decision_us": 3360,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 37,
+      "rx": 37,
+      "us": 3214,
+      "decision_us": 3214,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 38,
+      "rx": 38,
+      "us": 3129,
+      "decision_us": 3129,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 39,
+      "rx": 39,
+      "us": 3112,
+      "decision_us": 3113,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 40,
+      "rx": 40,
+      "us": 3115,
+      "decision_us": 3115,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 41,
+      "rx": 41,
+      "us": 2913,
+      "decision_us": 2913,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 42,
+      "rx": 42,
+      "us": 2861,
+      "decision_us": 2861,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 43,
+      "rx": 43,
+      "us": 2789,
+      "decision_us": 2789,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 44,
+      "rx": 44,
+      "us": 2674,
+      "decision_us": 2674,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 45,
+      "rx": 45,
+      "us": 2608,
+      "decision_us": 2608,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 46,
+      "rx": 46,
+      "us": 2687,
+      "decision_us": 2688,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 47,
+      "rx": 47,
+      "us": 2432,
+      "decision_us": 2432,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 48,
+      "rx": 48,
+      "us": 3972,
+      "decision_us": 3972,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 49,
+      "rx": 49,
+      "us": 2247,
+      "decision_us": 2247,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 50,
+      "rx": -1,
+      "us": 6327,
+      "decision_us": 6327,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 51,
+      "rx": -1,
+      "us": 6287,
+      "decision_us": 6287,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 52,
+      "rx": -1,
+      "us": 5986,
+      "decision_us": 5986,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 53,
+      "rx": -1,
+      "us": 6027,
+      "decision_us": 6027,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 54,
+      "rx": -1,
+      "us": 5918,
+      "decision_us": 5918,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 55,
+      "rx": -1,
+      "us": 5774,
+      "decision_us": 5774,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 56,
+      "rx": -1,
+      "us": 5698,
+      "decision_us": 5698,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 57,
+      "rx": -1,
+      "us": 5674,
+      "decision_us": 5674,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 58,
+      "rx": -1,
+      "us": 5665,
+      "decision_us": 5665,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 59,
+      "rx": -1,
+      "us": 5461,
+      "decision_us": 5462,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 60,
+      "rx": -1,
+      "us": 5429,
+      "decision_us": 5430,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 61,
+      "rx": -1,
+      "us": 5281,
+      "decision_us": 5282,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 62,
+      "rx": -1,
+      "us": 5171,
+      "decision_us": 5172,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 63,
+      "rx": -1,
+      "us": 5120,
+      "decision_us": 5120,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 64,
+      "rx": -1,
+      "us": 5052,
+      "decision_us": 5052,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 65,
+      "rx": -1,
+      "us": 4961,
+      "decision_us": 4961,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 66,
+      "rx": -1,
+      "us": 4872,
+      "decision_us": 4872,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 67,
+      "rx": -1,
+      "us": 4774,
+      "decision_us": 4774,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 68,
+      "rx": -1,
+      "us": 4734,
+      "decision_us": 4734,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 69,
+      "rx": -1,
+      "us": 4635,
+      "decision_us": 4635,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 70,
+      "rx": -1,
+      "us": 4528,
+      "decision_us": 4529,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 71,
+      "rx": -1,
+      "us": 4510,
+      "decision_us": 4510,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 72,
+      "rx": -1,
+      "us": 4388,
+      "decision_us": 4388,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 73,
+      "rx": -1,
+      "us": 4322,
+      "decision_us": 4322,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 74,
+      "rx": -1,
+      "us": 4228,
+      "decision_us": 4229,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 75,
+      "rx": -1,
+      "us": 4144,
+      "decision_us": 4144,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 76,
+      "rx": -1,
+      "us": 4118,
+      "decision_us": 4119,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 77,
+      "rx": -1,
+      "us": 4021,
+      "decision_us": 4021,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 78,
+      "rx": -1,
+      "us": 3921,
+      "decision_us": 3921,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 79,
+      "rx": -1,
+      "us": 3811,
+      "decision_us": 3812,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 80,
+      "rx": -1,
+      "us": 3704,
+      "decision_us": 3704,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 81,
+      "rx": -1,
+      "us": 3700,
+      "decision_us": 3700,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 82,
+      "rx": -1,
+      "us": 3715,
+      "decision_us": 3715,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 83,
+      "rx": -1,
+      "us": 3489,
+      "decision_us": 3489,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 84,
+      "rx": -1,
+      "us": 3450,
+      "decision_us": 3450,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 85,
+      "rx": -1,
+      "us": 3329,
+      "decision_us": 3329,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 86,
+      "rx": -1,
+      "us": 3250,
+      "decision_us": 3250,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 87,
+      "rx": -1,
+      "us": 3146,
+      "decision_us": 3146,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 88,
+      "rx": -1,
+      "us": 3093,
+      "decision_us": 3093,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 89,
+      "rx": -1,
+      "us": 3031,
+      "decision_us": 3031,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 90,
+      "rx": -1,
+      "us": 2962,
+      "decision_us": 2962,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 91,
+      "rx": -1,
+      "us": 2841,
+      "decision_us": 2841,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 92,
+      "rx": -1,
+      "us": 2769,
+      "decision_us": 2769,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 93,
+      "rx": -1,
+      "us": 2718,
+      "decision_us": 2718,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 94,
+      "rx": -1,
+      "us": 2631,
+      "decision_us": 2631,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 95,
+      "rx": -1,
+      "us": 2602,
+      "decision_us": 2602,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 96,
+      "rx": -1,
+      "us": 2917,
+      "decision_us": 2917,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 97,
+      "rx": -1,
+      "us": 2475,
+      "decision_us": 2476,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 98,
+      "rx": -1,
+      "us": 2255,
+      "decision_us": 2255,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 99,
+      "rx": -1,
+      "us": 6189,
+      "decision_us": 6189,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 100,
+      "rx": -1,
+      "us": 6183,
+      "decision_us": 6183,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 101,
+      "rx": -1,
+      "us": 6049,
+      "decision_us": 6049,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 102,
+      "rx": -1,
+      "us": 6054,
+      "decision_us": 6055,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 103,
+      "rx": -1,
+      "us": 5923,
+      "decision_us": 5924,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 104,
+      "rx": -1,
+      "us": 5874,
+      "decision_us": 5874,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 105,
+      "rx": -1,
+      "us": 5734,
+      "decision_us": 5734,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 106,
+      "rx": -1,
+      "us": 5618,
+      "decision_us": 5618,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 107,
+      "rx": -1,
+      "us": 5554,
+      "decision_us": 5554,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 108,
+      "rx": -1,
+      "us": 5489,
+      "decision_us": 5489,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 109,
+      "rx": -1,
+      "us": 5506,
+      "decision_us": 5506,
+      "state": 0,
+      "late": false,
+      "unsafe": true,
+      "fault": true
+    },
+    {
+      "i": 110,
+      "rx": 110,
+      "us": 5328,
+      "decision_us": 5328,
+      "state": 1,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 111,
+      "rx": 111,
+      "us": 5220,
+      "decision_us": 5220,
+      "state": 2,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 112,
+      "rx": 112,
+      "us": 5168,
+      "decision_us": 5168,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 113,
+      "rx": 113,
+      "us": 5065,
+      "decision_us": 5065,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 114,
+      "rx": 114,
+      "us": 5104,
+      "decision_us": 5104,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 115,
+      "rx": 115,
+      "us": 4948,
+      "decision_us": 4948,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 116,
+      "rx": 116,
+      "us": 4851,
+      "decision_us": 4851,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 117,
+      "rx": 117,
+      "us": 4816,
+      "decision_us": 4816,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 118,
+      "rx": 118,
+      "us": 4724,
+      "decision_us": 4724,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 119,
+      "rx": 119,
+      "us": 5050,
+      "decision_us": 5050,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 120,
+      "rx": 120,
+      "us": 4546,
+      "decision_us": 4546,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 121,
+      "rx": 121,
+      "us": 4468,
+      "decision_us": 4468,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 122,
+      "rx": 122,
+      "us": 4369,
+      "decision_us": 4369,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 123,
+      "rx": 123,
+      "us": 4307,
+      "decision_us": 4307,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 124,
+      "rx": 124,
+      "us": 4213,
+      "decision_us": 4213,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 125,
+      "rx": 125,
+      "us": 4160,
+      "decision_us": 4160,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 126,
+      "rx": 126,
+      "us": 4020,
+      "decision_us": 4020,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 127,
+      "rx": 127,
+      "us": 3996,
+      "decision_us": 3996,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 128,
+      "rx": 128,
+      "us": 3973,
+      "decision_us": 3973,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 129,
+      "rx": 129,
+      "us": 4332,
+      "decision_us": 4332,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 130,
+      "rx": 130,
+      "us": 3742,
+      "decision_us": 3742,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 131,
+      "rx": 131,
+      "us": 3609,
+      "decision_us": 3609,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 132,
+      "rx": 132,
+      "us": 3608,
+      "decision_us": 3608,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 133,
+      "rx": 133,
+      "us": 3529,
+      "decision_us": 3529,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 134,
+      "rx": 134,
+      "us": 3603,
+      "decision_us": 3603,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 135,
+      "rx": 135,
+      "us": 3336,
+      "decision_us": 3336,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 136,
+      "rx": 136,
+      "us": 3237,
+      "decision_us": 3240,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 137,
+      "rx": 137,
+      "us": 3181,
+      "decision_us": 3181,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 138,
+      "rx": 138,
+      "us": 3145,
+      "decision_us": 3145,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 139,
+      "rx": 139,
+      "us": 3004,
+      "decision_us": 3004,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 140,
+      "rx": 140,
+      "us": 2961,
+      "decision_us": 2961,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 141,
+      "rx": 141,
+      "us": 2910,
+      "decision_us": 2910,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 142,
+      "rx": 142,
+      "us": 2907,
+      "decision_us": 2907,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 143,
+      "rx": 143,
+      "us": 2696,
+      "decision_us": 2697,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 144,
+      "rx": 144,
+      "us": 2603,
+      "decision_us": 2603,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 145,
+      "rx": 145,
+      "us": 2498,
+      "decision_us": 2498,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 146,
+      "rx": 146,
+      "us": 2396,
+      "decision_us": 2397,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 147,
+      "rx": 147,
+      "us": 2297,
+      "decision_us": 2297,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 148,
+      "rx": 148,
+      "us": 2251,
+      "decision_us": 2251,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 149,
+      "rx": 149,
+      "us": 6163,
+      "decision_us": 6163,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 150,
+      "rx": 150,
+      "us": 6079,
+      "decision_us": 6079,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 151,
+      "rx": 151,
+      "us": 5985,
+      "decision_us": 5985,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 152,
+      "rx": 152,
+      "us": 5915,
+      "decision_us": 5915,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 153,
+      "rx": 153,
+      "us": 5881,
+      "decision_us": 5881,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 154,
+      "rx": 154,
+      "us": 5748,
+      "decision_us": 5748,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 155,
+      "rx": 155,
+      "us": 5678,
+      "decision_us": 5678,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 156,
+      "rx": 156,
+      "us": 5598,
+      "decision_us": 5598,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 157,
+      "rx": 157,
+      "us": 5500,
+      "decision_us": 5500,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 158,
+      "rx": 158,
+      "us": 5401,
+      "decision_us": 5401,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 159,
+      "rx": 159,
+      "us": 5369,
+      "decision_us": 5369,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 160,
+      "rx": 160,
+      "us": 5234,
+      "decision_us": 5234,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 161,
+      "rx": 161,
+      "us": 5170,
+      "decision_us": 5170,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 162,
+      "rx": 162,
+      "us": 5128,
+      "decision_us": 5129,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 163,
+      "rx": 163,
+      "us": 5028,
+      "decision_us": 5028,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 164,
+      "rx": 164,
+      "us": 4916,
+      "decision_us": 4916,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 165,
+      "rx": 165,
+      "us": 4839,
+      "decision_us": 4839,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 166,
+      "rx": 166,
+      "us": 4753,
+      "decision_us": 4753,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 167,
+      "rx": 167,
+      "us": 4698,
+      "decision_us": 4698,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 168,
+      "rx": 168,
+      "us": 4598,
+      "decision_us": 4598,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 169,
+      "rx": 169,
+      "us": 4550,
+      "decision_us": 4551,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 170,
+      "rx": 170,
+      "us": 4441,
+      "decision_us": 4441,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 171,
+      "rx": 171,
+      "us": 4379,
+      "decision_us": 4379,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 172,
+      "rx": 172,
+      "us": 4284,
+      "decision_us": 4284,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 173,
+      "rx": 173,
+      "us": 4235,
+      "decision_us": 4235,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 174,
+      "rx": 174,
+      "us": 4093,
+      "decision_us": 4094,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 175,
+      "rx": 175,
+      "us": 4051,
+      "decision_us": 4051,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 176,
+      "rx": 176,
+      "us": 3940,
+      "decision_us": 3940,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 177,
+      "rx": 177,
+      "us": 3926,
+      "decision_us": 3926,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 178,
+      "rx": 178,
+      "us": 3807,
+      "decision_us": 3807,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    },
+    {
+      "i": 179,
+      "rx": 179,
+      "us": 3739,
+      "decision_us": 3739,
+      "state": 3,
+      "late": false,
+      "unsafe": false,
+      "fault": false
+    }
+  ],
+  "summary": {
+    "passed": true,
+    "misses": 0,
+    "invalid": 60,
+    "p99_us": 6756,
+    "peak_us": 6777,
+    "stop_us": 6327,
+    "recovery_us": 105168,
+    "holds": 62,
+    "unsafe_motion": 0,
+    "unexpected_faults": 0,
+    "controller_errors": 0,
+    "stimulus_errors": 0,
+    "rules": [
+      {
+        "id": "SR-01",
+        "name": "Stop latency",
+        "value": 6.327,
+        "limit": 100,
+        "unit": "ms",
+        "status": "PASS"
+      },
+      {
+        "id": "SR-02",
+        "name": "Recovery time",
+        "value": 105.168,
+        "limit": 130,
+        "unit": "ms",
+        "status": "PASS"
+      },
+      {
+        "id": "SR-03",
+        "name": "Unsafe motion",
+        "value": 0,
+        "limit": 0,
+        "unit": "",
+        "status": "PASS"
+      },
+      {
+        "id": "SR-04",
+        "name": "Unexpected faults",
+        "value": 0,
+        "limit": 0,
+        "unit": "",
+        "status": "PASS"
+      },
+      {
+        "id": "SR-05",
+        "name": "State errors",
+        "value": 0,
+        "limit": 0,
+        "unit": "",
+        "status": "PASS"
+      },
+      {
+        "id": "SR-06",
+        "name": "Stimulus errors",
+        "value": 0,
+        "limit": 0,
+        "unit": "",
+        "status": "PASS"
+      }
+    ],
+    "events": [
+      {
+        "i": 50,
+        "event": "injection"
+      },
+      {
+        "i": 50,
+        "event": "stop",
+        "cause": "missing"
+      },
+      {
+        "i": 110,
+        "event": "cleared"
+      },
+      {
+        "i": 112,
+        "event": "restart"
+      }
+    ]
+  }
+}

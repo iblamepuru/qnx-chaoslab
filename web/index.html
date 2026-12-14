@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ChaosLab · QNX 8.0</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <nav>
+      <div class="wrap flex">
+        <div class="brand">
+          <svg
+            viewBox="0 0 36 36"
+            width="34"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+            stroke-linejoin="round"
+          >
+            <path d="M32 10 18 2 4 10v16l14 8 14-8" />
+            <path d="M3 18h9l4-8 5 16 4-8h10" /></svg
+          >ChaosLab
+        </div>
+        <div class="tabs flex">
+          <button data-page="bench" class="active">Test bench</button
+          ><button data-page="diff">Build comparison</button
+          ><button data-page="sched">Scheduling lab</button>
+        </div>
+        <span class="grow"></span
+        ><span class="mono" id="source">Linux host</span>
+        <button id="proof"><b>&lt;/&gt;</b> QNX 8.0</button>
+      </div>
+    </nav>
+    <main class="wrap">
+      <article id="bench">
+        <header class="flex">
+          <h1>Warehouse robot</h1>
+          <span id="sourceTag">Starting…</span><span class="grow"></span>
+          <button id="openPi" disabled>
+            <svg
+              width="17"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.8"
+              aria-hidden="true"
+            >
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path
+                d="M7 8h5v5H7zM15 9h6m-6 4h6M6 16h6M8 2v3m4-3v3m4-3v3M8 19v3m4-3v3m4-3v3"
+              /></svg
+            >Implementation with Raspberry Pi
+          </button>
+          <button id="limits">Edit rules</button
+          ><button id="export" disabled>↓ &nbsp;Export JSON</button>
+        </header>
+        <div class="grid">
+          <div class="stack">
+            <section id="twin">
+              <div id="scene"></div>
+              <div class="topbar flex">
+                <span class="chip" id="mode">Ready</span
+                ><span class="grow"></span>
+                <div class="camera flex">
+                  <button data-view="iso" class="active">Orbit</button
+                  ><button data-view="track">Follow</button
+                  ><button data-view="top">Top</button>
+                </div>
+              </div>
+              <div class="hud flex">
+                <span id="position"></span><span class="grow"></span
+                ><span id="cameraHint">Drag to rotate · Scroll to zoom</span>
+              </div>
+            </section>
+            <section class="flow">
+              <div class="flex">
+                <h2>Signal path</h2>
+                <span class="grow"></span><span id="reason"></span>
+              </div>
+              <div id="nodes"></div>
+            </section>
+            <section class="chart">
+              <div class="flex">
+                <h2>Cycle latency</h2>
+                <span id="ms"></span><span class="grow"></span
+                ><small class="legend"
+                  ><i></i> Cycle <i></i> Deadline <i></i> Fault</small
+                >
+              </div>
+              <canvas
+                id="plot"
+                aria-label="Cycle latency and injected faults over time"
+              ></canvas>
+              <div class="flex player">
+                <button id="play" disabled>Replay</button
+                ><input
+                  id="seek"
+                  aria-label="Time travel"
+                  type="range"
+                  min="0"
+                  max="179"
+                  value="0"
+                  disabled
+                /><span id="clock" class="mono"></span>
+              </div>
+            </section>
+          </div>
+          <div class="stack side">
+            <section class="settings">
+              <div class="flex">
+                <h2>Fault injection</h2>
+                <span class="grow"></span><span class="mono">20 Hz</span>
+              </div>
+              <fieldset id="settings">
+                <div id="options"></div>
+                <div class="flex formrow">
+                  <label
+                    >Fault duration<select id="seconds">
+                      <option value="1">1 s</option>
+                      <option value="2">2 s</option>
+                      <option value="3" selected>3 s</option>
+                    </select></label
+                  >
+                  <label
+                    >Deadline<select id="budget">
+                      <option value="10">10 ms</option>
+                      <option value="20" selected>20 ms</option>
+                      <option value="40">40 ms</option>
+                    </select></label
+                  >
+                  <label
+                    >Build<select id="build">
+                      <option>A</option>
+                      <option>B</option>
+                    </select></label
+                  >
+                </div>
+                <button id="run" class="primary" disabled>Run test</button>
+              </fieldset>
+              <button id="live" disabled>Start live demo</button>
+              <small id="hint"
+                >Disconnect a simulated sensor during a 15 s run.</small
+              >
+            </section>
+            <section class="assertions">
+              <div class="flex">
+                <h2>Safety requirements</h2>
+                <span class="grow"></span
+                ><span id="result" role="status">Ready</span>
+              </div>
+              <div id="rules"></div>
+              <div id="counts" class="flex"></div>
+            </section>
+          </div>
+        </div>
+        <section class="below">
+          <div class="flex">
+            <h2>Event timeline</h2>
+            <span class="grow"></span><span class="mono" id="trace"></span>
+          </div>
+          <div id="events"></div>
+        </section>
+        <section class="below">
+          <div class="flex">
+            <h2>Run history</h2>
+            <span class="grow"></span><button id="import">Import trace</button
+            ><input hidden type="file" accept=".json" id="file" />
+          </div>
+          <div id="history"></div>
+        </section>
+      </article>
+      <article id="diff" hidden>
+        <header class="flex">
+          <h1>Build comparison</h1>
+          <span class="grow"></span><button id="pair">Run both builds</button>
+        </header>
+        <section class="compare">
+          <div class="flex">
+            <h2>Sensor loss · 3 seconds</h2>
+            <span class="grow"></span><span id="pairLabel" class="mono"></span>
+          </div>
+          <div id="comparison"></div>
+        </section>
+        <section class="below">
+          <h2>Reproduce in CI</h2>
+          <pre>
+make compare
+./chaoslab run test-scenarios/drop.json --build A --out a.json --junit a.xml
+./chaoslab run test-scenarios/drop.json --build B --out b.json --junit b.xml
+./chaoslab diff a.json b.json --html comparison.html</pre
+          >
+          <p>
+            Build B intentionally adds one validation cycle. The runner returns
+            a failure for any violated rule. The diff also flags recovery
+            regressions greater than 20% by default.
+          </p>
+        </section>
+      </article>
+      <article id="sched" hidden></article>
+      <article id="pi" hidden></article>
+      <footer>
+        ChaosLab &nbsp; / &nbsp; Virtual warehouse · Simulated drive · QNX 8.0
+        controller
+      </footer>
+    </main>
+    <dialog id="modal">
+      <form method="dialog"><button aria-label="Close">✕</button></form>
+      <div id="body"></div>
+    </dialog>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
