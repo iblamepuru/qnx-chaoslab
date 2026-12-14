@@ -198,6 +198,16 @@ class ProcessStats:
         return self.current
 
 
+def agent_missing_message():
+    """Explain how to enable live tests when the compiled agent is absent."""
+    if os.name == "nt":
+        return ("Live tests need the Linux test agent, which cannot run on Windows. "
+                "Open this folder in WSL (Ubuntu), run make proof, then python3 lab.py. "
+                "Recorded runs, Build comparison and the Raspberry Pi guide work here.")
+    return ("The test agent is not built yet. Run make proof (see README), then restart lab.py. "
+            "Recorded runs, Build comparison and the Raspberry Pi guide work without it.")
+
+
 def experiment(plan, remote=None, token=None):
     validate(plan)
     variant = plan.get("build", "A")
@@ -215,6 +225,8 @@ def experiment(plan, remote=None, token=None):
         digest = None
     else:
         binary = ROOT / ("build/agent-b" if variant == "B" else "build/agent")
+        if not binary.is_file():
+            raise ValueError(agent_missing_message())
         digest = hashlib.sha256(binary.read_bytes()).hexdigest()
         cmd = [str(binary)]
     cmd += [plan["scenario"], str(plan["seconds"]), str(plan["budget"])]
@@ -478,4 +490,6 @@ if __name__ == "__main__":
     server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
     server.remote = args.ssh
     print(f"ChaosLab at http://127.0.0.1:{args.port}", flush=True)
+    if not args.ssh and not (ROOT / "build/agent").is_file():
+        print("Note: " + agent_missing_message(), flush=True)
     server.serve_forever()

@@ -33,6 +33,12 @@ make run
 
 Open [127.0.0.1:3000](http://127.0.0.1:3000). Stop with Ctrl+C. For another port, use `python3 lab.py --port 3001` after building. Optional model tests run with `node tests/models.mjs` on Node 18+.
 
+### On Windows
+
+Live tests use a Linux agent, so run ChaosLab inside WSL. In PowerShell as administrator, run `wsl --install -d Ubuntu` and restart. Open Ubuntu, then clone or copy the repository into your Linux home folder (for example `~/qnx-chaoslab`), not under `/mnt/c`, to avoid Windows line endings and slow builds. Follow the Linux quick start above, then open [127.0.0.1:3000](http://127.0.0.1:3000) in your Windows browser.
+
+Running `python lab.py` directly on Windows still serves the recorded runs, Build comparison and the Raspberry Pi guide. Live tests explain that they need WSL.
+
 ## Try a Raspberry Pi 4 without hardware
 
 Select **Implementation with Raspberry Pi** on the test bench or open the [3D walkthrough](http://127.0.0.1:3000/#raspberry-pi) while the server is running. Drag the model to turn it, scroll to zoom and use **Reset view** to return to the original angle.
